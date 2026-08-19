@@ -12,7 +12,3 @@ This repository contains my code, experiments, and notes while studying Andrej K
 ## Current Progress
 
 - `work/01-micrograd/`: Scalar automatic differentiation, computation graphs, backpropagation, and a minimal neural network.
-
-## Learning Method
-
-For each lecture: reproduce the original implementation, make one observable change, then record the result and explanation.
