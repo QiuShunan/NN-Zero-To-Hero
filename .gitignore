@@ -1,0 +1,20 @@
+# Local Python environment and generated notebook state
+.venv/
+upstream/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Generated runs, checkpoints, and large model artifacts
+runs/
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
